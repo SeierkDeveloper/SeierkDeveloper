@@ -17,12 +17,13 @@ I build AI tools that do real work, and I ship them in the open. Protocols where
 
 <br/>
 
-## Coming next
+## Building now
 
-<a href="https://github.com/SeierkDeveloper/Sigil"><img src="assets/sigil-card.svg" width="100%" alt="Sigil: your AI self, owned by you, forever. Coming soon." /></a>
+<a href="https://github.com/SeierkDeveloper/Sigil"><img src="assets/sigil-card.svg" width="100%" alt="Sigil: your AI self, owned by you, forever. Live at sigilvault.fun." /></a>
 
 <p>
 <a href="https://github.com/SeierkDeveloper/Sigil"><img src="https://img.shields.io/badge/Sigil-open%20source-0d1117?style=for-the-badge&labelColor=07080a&color=1f2328" alt="Sigil on GitHub" /></a>
+<a href="https://sigilvault.fun"><img src="https://img.shields.io/badge/sigilvault.fun-live-0d1117?style=for-the-badge&labelColor=07080a&color=1f2328" alt="Website" /></a>
 <a href="https://x.com/SigilVault"><img src="https://img.shields.io/badge/X-@SigilVault-0d1117?style=for-the-badge&labelColor=07080a&color=1f2328" alt="Sigil on X" /></a>
 </p>
 
