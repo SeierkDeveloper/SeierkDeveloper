@@ -19,6 +19,18 @@ I build AI tools that do real work, and I ship them in the open. Protocols where
 
 ## Building now
 
+<a href="https://github.com/CensusScreener/census"><img src="assets/census-card.svg" width="100%" alt="Census: every token, and who still runs it. Live at censusscreener.fun." /></a>
+
+<p>
+<a href="https://github.com/CensusScreener/census"><img src="https://img.shields.io/badge/Census-open%20source-0d1117?style=for-the-badge&labelColor=07080a&color=1f2328" alt="Census on GitHub" /></a>
+<a href="https://censusscreener.fun"><img src="https://img.shields.io/badge/censusscreener.fun-live-0d1117?style=for-the-badge&labelColor=07080a&color=1f2328" alt="Website" /></a>
+<a href="https://x.com/CensusScreener"><img src="https://img.shields.io/badge/X-@CensusScreener-0d1117?style=for-the-badge&labelColor=07080a&color=1f2328" alt="Census on X" /></a>
+</p>
+
+A token screener for six chains that also shows who runs each token's page. Price, chart, trades, holders and checks are free for every token, and the full page comes on when $CENSUS is burned for it. When a developer has sold everything, the page goes to the holders, and they vote on who runs it next.
+
+<br/>
+
 <a href="https://github.com/SeierkDeveloper/Sigil"><img src="assets/sigil-card.svg" width="100%" alt="Sigil: your AI self, owned by you, forever. Live at sigilvault.fun." /></a>
 
 <p>
