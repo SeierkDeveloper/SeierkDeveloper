@@ -31,7 +31,7 @@ A token screener for six chains that also shows who runs each token's page. Pric
 
 <br/>
 
-<a href="https://github.com/SeierkDeveloper/Sigil"><img src="assets/sigil-card.svg" width="100%" alt="Sigil: your AI self, owned by you, forever. Live at sigilvault.fun." /></a>
+<a href="https://github.com/SeierkDeveloper/Sigil"><img src="assets/sigil-card.svg" width="100%" alt="Sigil: your AI self, owned by you, forever. Live at sigilvault.fun. $SIGIL all-time high market cap $171K." /></a>
 
 <p>
 <a href="https://github.com/SeierkDeveloper/Sigil"><img src="https://img.shields.io/badge/Sigil-open%20source-0d1117?style=for-the-badge&labelColor=07080a&color=1f2328" alt="Sigil on GitHub" /></a>
